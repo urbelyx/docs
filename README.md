@@ -8,10 +8,11 @@
 |---|---|
 | [AGENTS.md](AGENTS.md) | Правила для всех, кто пишет код (люди и ИИ) |
 | [docs/layers.md](docs/layers.md) | 7 слоёв и что каждому можно |
-| [docs/repos.md](docs/repos.md) | 10 репозиториев: что где лежит |
+| [docs/repos.md](docs/repos.md) | Репозитории: что где лежит |
 | [docs/code-rules.md](docs/code-rules.md) | Правила против толстых файлов, проверки |
 | [docs/connectors.md](docs/connectors.md) | Слой подключений: на месте и из центра |
 | [docs/tasks.md](docs/tasks.md) | Единая задача и автоматическая цепочка |
+| [docs/metering.md](docs/metering.md) | Учёт по приборам: показания, привязка к дому, сбои |
 | [docs/release.md](docs/release.md) | Выпуск через git, обновление, откат |
 | [docs/decisions.md](docs/decisions.md) | Решения владельца и открытые вопросы |
 
