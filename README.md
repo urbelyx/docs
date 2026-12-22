@@ -15,4 +15,10 @@
 | [docs/release.md](docs/release.md) | Выпуск через git, обновление, откат |
 | [docs/decisions.md](docs/decisions.md) | Решения владельца и открытые вопросы |
 
+## Направления развития
+
+| Направление | Состояние |
+|---|---|
+| [Инженерные системы и мониторинг, рабочее место ПТО](docs/pto-and-engineering-monitoring.md) | Записано 22.12.2026, на паузе. Первый источник данных NEKTA |
+
 Подробный документ архитектуры: https://claude.ai/artifact/4W54sPzjj9jXWzCCKFKLbq
